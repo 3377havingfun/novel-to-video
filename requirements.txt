@@ -1,0 +1,15 @@
+# Novel to Video - Requirements
+# Core dependencies for the pipeline
+
+# Minecraft API (optional, for live mode)
+# mcpi>=1.2.0  # Uncomment for real Minecraft integration
+
+# Video processing
+# ffmpeg-python>=0.2.0  # For video compilation (optional)
+
+# TTS (optional - for production use)
+# openai>=1.0.0  # For GPT-based parsing and TTS
+# elevenlabs>=0.2.0  # For high-quality voice generation
+
+# Development
+pytest>=7.0.0  # For testing
